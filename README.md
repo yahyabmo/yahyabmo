@@ -124,5 +124,5 @@ yahya = {
 
 <p align="center"><sub>
   This README rebuilds itself every night: a new fractal and fresh numbers, by <a href=".github/workflows/refresh.yml">a GitHub Action</a> and <a href="scripts">plain Node.js</a>.<br>
-  Last build: 2026-12-03 at 04:45 UTC
+  Last build: 2026-12-03 at 10:07 UTC
 </sub></p>
