@@ -6,6 +6,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://me.yahyabmo.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-me.yahyabmo.com-0e8a95?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/yahya-bel-hajjam"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Yahya_Bel_Hajjam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://enseirb-matmeca.bordeaux-inp.fr/fr"><img alt="ENSEIRB-MATMECA" src="https://img.shields.io/badge/ENSEIRB--MATMECA-Data_Science_%26_AI-6e40c9?style=for-the-badge"></a>
   <a href="https://www.google.com/maps/place/Bordeaux"><img alt="Based in Bordeaux" src="https://img.shields.io/badge/Bordeaux-France-1f6feb?style=for-the-badge"></a>
