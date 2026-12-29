@@ -107,12 +107,12 @@ yahya = {
 
 ## Fractal of the day
 
-<img alt="Today's corner of the Mandelbrot set, magnified 726 times" src="assets/fractal.jpg?d=2026-12-28" width="100%">
+<img alt="Today's corner of the Mandelbrot set, magnified 21,309 times" src="assets/fractal.jpg?d=2026-12-29" width="100%">
 
 <p align="center"><sub>
-  <b>2026-12-28</b> · c = 0.39188443 + 0.20078101 i · magnified 726 times · 2,050 iterations · Orchid palette<br>
+  <b>2026-12-29</b> · c = -1.193105799 + 0.162274283 i · magnified 21,309 times · 4,372 iterations · Aurora palette<br>
   A new place on the edge of the set every night, found and rendered by this repository's GitHub Action.
-  Explore it in <a href="https://github.com/yahyabmo/the-mandelbrot-set">Mandelbrot Odyssey</a>: once installed, <a href="http://localhost:5191/#re=0.39188443&im=0.20078101&w=4.134564e-3">open this view</a>.
+  Explore it in <a href="https://github.com/yahyabmo/the-mandelbrot-set">Mandelbrot Odyssey</a>: once installed, <a href="http://localhost:5191/#re=-1.193105799&im=0.162274283&w=1.407823e-4">open this view</a>.
 </sub></p>
 
 ## By the numbers
@@ -126,5 +126,5 @@ yahya = {
 
 <p align="center"><sub>
   This README rebuilds itself every night: a new fractal and fresh numbers, by <a href=".github/workflows/refresh.yml">a GitHub Action</a> and <a href="scripts">plain Node.js</a>.<br>
-  Last build: 2026-12-28 at 13:59 UTC
+  Last build: 2026-12-29 at 13:23 UTC
 </sub></p>
